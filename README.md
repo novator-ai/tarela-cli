@@ -2,73 +2,73 @@
 
 [Español](#español) · [Português do Brasil](#português-do-brasil) · [English](#english)
 
-Node.js 20+ · MIT © 2026 Novator AI · [Tarela](https://tarela.app/desarrolladores)
-
-| Español | Português do Brasil | English |
-| --- | --- | --- |
-| La rama `dev` puede incluir cambios aún no publicados en npm. | A branch `dev` pode ter mudanças ainda não publicadas no npm. | The `dev` branch may include changes not yet on npm. |
-| Compara las versiones antes de usar `notes`. | Compare as versões antes de usar `notes`. | Check versions before using `notes`. |
-
-```sh
-npm view @tarela/cli dist-tags
-tarela --version
-```
-
-[Contribuir · Como contribuir · Contributing](https://github.com/novator-ai/tarela-cli/blob/dev/CONTRIBUTING.md)
+[Node.js 20+](https://nodejs.org/) · [npm](https://www.npmjs.com/package/@tarela/cli) · [v0.5.0](https://github.com/novator-ai/tarela-cli/releases/tag/v0.5.0) · [MIT](LICENSE) © Novator AI
 
 ## Español
 
-¿Ya puedes entregar un pedido pagado si falta una caja? Practica con ejemplos de ventas, citas e inventario. Desde la carpeta del proyecto, consulta la ayuda sin instalar nada. Para leer ejercicios necesitas conexión a [Tarela](https://tarela.app/novedades). No necesitas una cuenta.
+Practica decisiones de ventas, citas e inventario desde la terminal. Tarela CLI trae ejercicios de comercios en español latinoamericano, portugués de Brasil e inglés. Para leerlos solo necesitas Node.js y conexión a internet. No necesitas una cuenta ni una clave.
+
+**¿A quién le ofreces la hora libre?** En el salón se liberaron 60 minutos. Una persona pidió un corte de 45 minutos y otra un tinte de 90. Antes de escribirles, revisa qué servicio cabe en la agenda.
 
 ```sh
-node tarela.mjs --help --lang es
-node tarela.mjs notes --lang es
-node tarela.mjs notes pedido-incompleto --lang es
+npx --yes @tarela/cli@0.5.0 notes hueco-en-la-agenda --lang es-419
 ```
 
-Abre el enlace de la práctica, compara tu respuesta con los datos y revisa el borrador antes de compartirlo. Si usas el paquete instalado, sustituye `node tarela.mjs` por `tarela`. Comprueba la versión con `tarela --version`. El comando `notes` requiere la versión 0.5.0 o posterior y una API compatible.
+La terminal muestra el caso, los puntos que debes revisar y una tarea para tu asistente. [Comprueba tu respuesta en el navegador](https://tarela.app/novedades?nota=hueco-en-la-agenda&lang=es-419). El comando no envía mensajes ni confirma citas.
 
-Para el catálogo y las Skills, crea una clave en [Club Tarela](https://tarela.app/club) y guárdala en tu gestor de secretos. Usa una carpeta privada de confianza. `check` solo revisa. Si hay una actualización, pide permiso antes de ejecutar `update`. Conserva tus cambios en otra carpeta. Si compartes una clave por error, revócala en el Club.
+[Más ejemplos](https://tarela.app/desarrolladores) · [Novedades y suscripción](https://tarela.app/novedades#cambios) · [Proponer un ejercicio](https://github.com/novator-ai/tarela-cli/issues/new?template=feature.yml)
 
 ## Português do Brasil
 
-Há duas canecas na prateleira. Dá para prometer as duas ao cliente? Pratique com exemplos de estoque, vendas e agendamentos. Na pasta do projeto, consulte a ajuda sem instalar nada. Para ler os exercícios, conecte-se à [Tarela](https://tarela.app/novedades?lang=pt-BR). Não precisa de conta.
+Pratique decisões de vendas, agendamentos e estoque no terminal. A Tarela CLI traz exercícios em português do Brasil, espanhol latino-americano e inglês. Para consultar os exemplos, basta ter Node.js e acesso à internet. Não precisa de conta nem de chave.
+
+**Dá para prometer duas canecas pelo Instagram?** Na prateleira há três canecas azuis de 350 ml. Duas já estão reservadas. Confira o que está disponível antes de responder à cliente.
 
 ```sh
-node tarela.mjs --help --lang pt-BR
-node tarela.mjs notes --lang pt-BR
-node tarela.mjs notes muse-brasil-stock --lang pt-BR
+npx --yes @tarela/cli@0.5.0 notes muse-brasil-stock --lang pt-BR
 ```
 
-Abra o link, confira os dados e revise o rascunho antes de compartilhar. Com o pacote instalado, troque `node tarela.mjs` por `tarela`. Confira a versão com `tarela --version`. O comando `notes` requer a versão 0.5.0 ou superior e uma API compatível.
+O terminal mostra o caso, os pontos de conferência e uma tarefa para o seu assistente. [Confira sua resposta no navegador](https://tarela.app/novedades?nota=muse-brasil-stock&lang=pt-BR). O comando não envia mensagens nem altera o estoque.
 
-Para o catálogo e as Skills, crie uma chave no [Clube Tarela](https://tarela.app/club?lang=pt-BR) e guarde-a em um gerenciador de segredos. Use uma pasta pessoal de confiança. O comando `check` só verifica. Peça autorização antes de executar `update`. Salve suas alterações em outra pasta. Se expuser a chave, revogue-a no Clube.
+[Mais exemplos](https://tarela.app/desarrolladores?lang=pt-BR) · [Novidades e assinatura por e-mail](https://tarela.app/novedades?lang=pt-BR#cambios) · [Sugerir um exercício](https://github.com/novator-ai/tarela-cli/issues/new?template=feature.yml)
 
 ## English
 
-Can the next shift rely on your stock count? Practice everyday decisions about orders, bookings and inventory. Run help offline from the source directory without installing dependencies. Exercises require a connection to [Tarela](https://tarela.app/novedades?lang=en) and work without an account.
+Practice everyday decisions about bookings, sales and inventory from your terminal. Tarela CLI brings small-business exercises to you in English, Latin American Spanish and Brazilian Portuguese. The public exercises need Node.js and an internet connection. No account or API key is required.
+
+**Can the next shift trust the stock count?** Two branches carry the same SKU. One row is blank and another shows zero. Decide what to verify before handing over the count.
 
 ```sh
-node tarela.mjs --help --lang en
-node tarela.mjs notes --lang en
-node tarela.mjs notes contar-la-sucursal-correcta --lang en --json
+npx --yes @tarela/cli@0.5.0 notes contar-la-sucursal-correcta --lang en
 ```
 
-Open the practice link, compare the draft with the evidence and review it before sharing. With the package installed, replace `node tarela.mjs` with `tarela`. Check `tarela --version`. The `notes` command requires 0.5.0 or later and a compatible API.
+The terminal shows the scenario, a review checklist and a prompt for your assistant. [Check your answer in the browser](https://tarela.app/novedades?nota=contar-la-sucursal-correcta&lang=en). The command leaves your inventory unchanged.
 
-For the catalog and Skills, create a key in [Club Tarela](https://tarela.app/club?lang=en) and use a secret manager. Use a trusted private directory. The `check` command is read-only. Ask for approval before running `update`. Keep local edits in a separate folder. Revoke exposed keys in Club.
+[More examples](https://tarela.app/desarrolladores?lang=en) · [Updates and email signup](https://tarela.app/novedades?lang=en#cambios) · [Suggest an exercise](https://github.com/novator-ai/tarela-cli/issues/new?template=feature.yml)
 
-## Idioma · Idioma · Language
+## Instalar · Install
+
+```sh
+npm install --global @tarela/cli@0.5.0
+tarela --version
+tarela --help
+```
+
+| Español | Português | English | CLI |
+| --- | --- | --- | --- |
+| Ver ejercicios | Listar exercícios | List exercises | `tarela notes --lang es-419` |
+| Leer un caso | Ler um caso | Read an exercise | `tarela notes muse-brasil-stock --lang pt-BR` |
+| Obtener JSON | Obter JSON | Get JSON | `tarela notes contar-la-sucursal-correcta --lang en --json` |
 
 `--lang` → `TARELA_LANG` → `LC_ALL` → `LC_MESSAGES` → `LANG` → `es-419`
 
-| Español | Português | English |
-| --- | --- | --- |
-| es, es-419, es-MX | pt, pt-BR, pt_BR | en, en-US, en_GB |
-| La ayuda y el catálogo cambian de idioma. | A ajuda e o catálogo mudam de idioma. | Help and the catalog follow the selected language. |
-| Los IDs, las claves JSON, los archivos y los datos del negocio se conservan. | IDs, chaves JSON, arquivos e dados da loja são preservados. | IDs, JSON keys, files and merchant data stay unchanged. |
+## Club · Clube
 
-## Comandos · Comandos · Commands
+- **ES** · El catálogo y las Skills requieren una clave del [Club](https://tarela.app/club). Guárdala en tu gestor de secretos como `TARELA_SKILL_TOKEN` para producción. Trabaja en una carpeta privada y revisa los cambios locales antes de actualizar. Revoca cualquier clave expuesta.
+- **PT** · O catálogo e as Skills exigem uma chave do [Clube](https://tarela.app/club?lang=pt-BR). Guarde-a no gerenciador de segredos como `TARELA_SKILL_TOKEN` para produção. Use uma pasta privada e confira as alterações locais antes de atualizar. Revogue qualquer chave exposta.
+- **EN** · The catalog and Skills require a [Club](https://tarela.app/club?lang=en) key. Keep the production key in your secret manager as `TARELA_SKILL_TOKEN`. Use a private directory and review local changes before updating. Revoke any exposed key.
+
+### Comandos · Commands
 
 | Acceso · Acesso · Access | Comando · Comando · Command |
 | --- | --- |
@@ -101,4 +101,15 @@ tarela skills update tarela-daily-operations --dir ./skills
 - Use uma chave por ambiente. Nunca cole chaves em comandos, relatos de erro ou conversas. Exercícios e consultas públicas não enviam chaves. O estabelecimento deve confirmar o agendamento.
 - Use separate keys per environment. Keep keys out of commands, issues and chats. Exercises and public booking lookups omit keys. The business must confirm bookings.
 
-[Guía](https://tarela.app/desarrolladores) · [Guia](https://tarela.app/desarrolladores?lang=pt-BR) · [Guide](https://tarela.app/desarrolladores?lang=en) · [npm](https://www.npmjs.com/package/@tarela/cli)
+## Contribuir · Como contribuir · Contribute
+
+- **ES** · Abre un PR hacia `dev` para mejorar una traducción o añadir una prueba. Usa ejemplos ficticios. Las issues son públicas. Reporta problemas de seguridad en privado.
+- **PT** · Envie um PR para `dev` com uma tradução ou um teste. Use exemplos fictícios. As issues são públicas. Relate falhas de segurança em privado.
+- **EN** · Open a PR against `dev` to improve a translation or add a test. Use fictional examples. Issues are public. Report security problems privately.
+
+```sh
+node --test cli.test.mjs
+node tarela.mjs --help
+```
+
+[CONTRIBUTING](CONTRIBUTING.md) · [CHANGELOG](CHANGELOG.md) · [SECURITY](SECURITY.md) · [Private report](https://github.com/novator-ai/tarela-cli/security/advisories/new)
