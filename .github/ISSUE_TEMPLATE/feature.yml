@@ -1,0 +1,31 @@
+name: Mejora · Melhoria · Feature
+description: Un cambio en la CLI · Uma mudança na CLI · Propose a CLI change
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Solo datos ficticios. Use apenas dados fictícios. Use fictional data only.
+        Seguridad · Segurança · Security → contact@novatorai.io
+  - type: textarea
+    id: task
+    attributes:
+      label: Tarea de la tienda · Tarefa da loja · Merchant task
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Comando y resultado · Comando e resultado · Command and expected result
+      placeholder: tarela notes --lang es
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área · Area
+      options:
+        - CLI
+        - JSON
+        - Idiomas · Languages
+        - Documentación · Documentação · Docs
+        - Skills

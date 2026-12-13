@@ -1,0 +1,46 @@
+{
+  "name": "@tarela/cli",
+  "version": "0.5.0",
+  "description": "Explore multilingual AI exercises for merchants, read Tarela workflows and manage Club Skills.",
+  "type": "module",
+  "bin": {
+    "tarela": "./tarela.mjs"
+  },
+  "files": [
+    "tarela.mjs",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "tarela",
+    "cli",
+    "small-business",
+    "ai-agents",
+    "inventory",
+    "appointments",
+    "latin-america",
+    "inventario",
+    "estoque",
+    "cotizaciones",
+    "agendamentos",
+    "es-419",
+    "pt-br"
+  ],
+  "homepage": "https://tarela.app/desarrolladores",
+  "license": "MIT",
+  "author": "Novator AI",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/novator-ai/tarela-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/novator-ai/tarela-cli/issues"
+  },
+  "private": true,
+  "scripts": {
+    "test": "node --test cli.test.mjs"
+  }
+}

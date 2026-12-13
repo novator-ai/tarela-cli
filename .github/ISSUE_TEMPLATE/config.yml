@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Seguridad privada · Segurança privada · Private security reports
+    url: https://github.com/novator-ai/tarela-cli/security/policy
+    about: Sin datos públicos · Não publique dados · Report privately

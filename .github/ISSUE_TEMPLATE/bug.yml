@@ -1,0 +1,38 @@
+name: Error · Erro · Bug
+description: Ejemplo ficticio · Exemplo fictício · Fictional example
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Seguridad · Segurança · Security** → contact@novatorai.io
+
+        No incluyas claves ni datos de clientes.
+        Não inclua chaves nem dados de clientes.
+        Keep keys and customer data private.
+  - type: dropdown
+    id: language
+    attributes:
+      label: Idioma · Language
+      options: [Español, Português do Brasil, English]
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Tarela CLI / Node.js / OS
+      placeholder: 0.5.0 / 24 / Linux
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Pasos · Passos · Steps
+      placeholder: tarela notes --lang es
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Resultado esperado y real · Resultado esperado e real · Expected and actual result
+    validations:
+      required: true

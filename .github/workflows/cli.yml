@@ -1,0 +1,34 @@
+name: Verify CLI
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  test:
+    name: CLI / ${{ matrix.os }} / Node ${{ matrix.node }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 8
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest]
+        node: [20, 22, 24, 26]
+        include:
+          - os: windows-latest
+            node: 24
+          - os: macos-latest
+            node: 24
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6.5.0
+        with:
+          node-version: ${{ matrix.node }}
+          package-manager-cache: false
+      - name: Keep community builds private to npm
+        run: node -e "require('node:assert/strict').equal(require('./package.json').private, true)"
+      - run: node --test cli.test.mjs
+      - run: node tarela.mjs --help --lang es
+      - run: node tarela.mjs --help --lang pt-BR
+      - run: node tarela.mjs --help --lang en
+      - run: npm pack --dry-run --ignore-scripts --offline
