@@ -4,6 +4,8 @@
 
 [Node.js 20+](https://nodejs.org/) · [npm](https://www.npmjs.com/package/@tarela/cli) · [v0.5.0](https://github.com/novator-ai/tarela-cli/releases/tag/v0.5.0) · [MIT](LICENSE) © Novator AI
 
+[Probar sin instalar](https://tarela.app/novedades?nota=hueco-en-la-agenda&lang=es-419) · [Testar sem instalar](https://tarela.app/novedades?nota=muse-brasil-stock&lang=pt-BR) · [Try in your browser](https://tarela.app/novedades?nota=contar-la-sucursal-correcta&lang=en)
+
 ## Español
 
 Practica decisiones de ventas, citas e inventario desde la terminal. Tarela CLI trae ejercicios de comercios en español latinoamericano, portugués de Brasil e inglés. Para leerlos solo necesitas Node.js y conexión a internet. No necesitas una cuenta ni una clave.
@@ -15,6 +17,8 @@ npx --yes @tarela/cli@0.5.0 notes hueco-en-la-agenda --lang es-419
 ```
 
 La terminal muestra el caso, los puntos que debes revisar y una tarea para tu asistente. [Comprueba tu respuesta en el navegador](https://tarela.app/novedades?nota=hueco-en-la-agenda&lang=es-419). El comando no envía mensajes ni confirma citas.
+
+**[Juega en equipo](https://tarela.app/novedades?utm_source=github&utm_medium=readme&utm_campaign=retos_es#retos)** · Elige tres casos de citas, ventas o inventario. Copia una plantilla para tu negocio. Después de resolver un caso, invita a alguien por WhatsApp sin revelar la respuesta.
 
 [Más ejemplos](https://tarela.app/desarrolladores) · [Novedades y suscripción](https://tarela.app/novedades#cambios) · [Proponer un ejercicio](https://github.com/novator-ai/tarela-cli/issues/new?template=feature.yml)
 
@@ -30,6 +34,8 @@ npx --yes @tarela/cli@0.5.0 notes muse-brasil-stock --lang pt-BR
 
 O terminal mostra o caso, os pontos de conferência e uma tarefa para o seu assistente. [Confira sua resposta no navegador](https://tarela.app/novedades?nota=muse-brasil-stock&lang=pt-BR). O comando não envia mensagens nem altera o estoque.
 
+**[Pratique em equipe](https://tarela.app/novedades?lang=pt-BR&utm_source=github&utm_medium=readme&utm_campaign=retos_pt#retos)** · Escolha três casos de agenda, vendas ou estoque e copie um modelo para a loja. Ao acertar, convide alguém pelo WhatsApp sem revelar a resposta.
+
 [Mais exemplos](https://tarela.app/desarrolladores?lang=pt-BR) · [Novidades e assinatura por e-mail](https://tarela.app/novedades?lang=pt-BR#cambios) · [Sugerir um exercício](https://github.com/novator-ai/tarela-cli/issues/new?template=feature.yml)
 
 ## English
@@ -43,6 +49,8 @@ npx --yes @tarela/cli@0.5.0 notes contar-la-sucursal-correcta --lang en
 ```
 
 The terminal shows the scenario, a review checklist and a prompt for your assistant. [Check your answer in the browser](https://tarela.app/novedades?nota=contar-la-sucursal-correcta&lang=en). The command leaves your inventory unchanged.
+
+**[Try a team challenge](https://tarela.app/novedades?lang=en&utm_source=github&utm_medium=readme&utm_campaign=retos_en#retos)** · Choose three booking, sales or stock cases and copy a template for your shop. Solve a case and invite a coworker on WhatsApp without giving away the answer.
 
 [More examples](https://tarela.app/desarrolladores?lang=en) · [Updates and email signup](https://tarela.app/novedades?lang=en#cambios) · [Suggest an exercise](https://github.com/novator-ai/tarela-cli/issues/new?template=feature.yml)
 
